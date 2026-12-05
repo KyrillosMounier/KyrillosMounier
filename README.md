@@ -89,19 +89,6 @@ I've delivered production systems across **travel technology, AI-driven educatio
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KyrillosMounier&show_icons=true&hide_border=true&title_color=0F5C6B&icon_color=0F5C6B&text_color=444" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyrillosMounier&layout=compact&hide_border=true&title_color=0F5C6B&text_color=444" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=KyrillosMounier&hide_border=true&ring=0F5C6B&fire=0F5C6B&currStreakLabel=0F5C6B" alt="GitHub streak"/>
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm open to **senior backend, AI engineering, and technical lead** roles.
